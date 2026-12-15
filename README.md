@@ -142,7 +142,7 @@ flutter build apk --release
 ໄຟລ໌ APK ຈະຢູ່ໃນ:
 
 ```text
-app-release.apk
+travel_packing_checklist_app/app-release.apk
 ```
 
 ## 10. ຄຳສັບ Technical English
